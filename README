@@ -1,0 +1,53 @@
+# CFD–DEM Cases for Hydrogen-Based Direct Reduction of Iron Ore
+
+This repository provides CFD–DEM simulation case files associated with the study:
+
+**“Multiscale Modeling for Hydrogen-Based Direct Reduction of Iron Ore with CFD–DEM: From Single Pellet to Packed Bed.”**
+
+The files are shared as reference cases for researchers studying hydrogen-based reduction of iron ore using CFD–DEM methods.
+
+## Case files
+
+**[Download CFD-DEM-Cases.zip](./CFD-DEM-Cases.zip)**
+
+The archive contains:
+
+```text
+SingleParticleCases/
+├── 1132/
+└── 1233/
+FixbedCase/
+└── 1223/
+```
+
+- **`SingleParticleCases/`** — single-pellet reduction simulation cases.
+- **`FixbedCase/`** — packed-bed reduction simulation case.
+
+## Software
+
+The supplied cases specify **`cfdemSolverRhoPimpleChem`** as the CFD–DEM solver in their OpenFOAM configuration files and run scripts.
+
+The CFDEMcoupling-PFM software is available at:
+
+**[ParticulateFlow/CFDEMcoupling-PFM](https://github.com/ParticulateFlow/CFDEMcoupling-PFM)**
+
+The shared case files are **not presented as requiring a separately customized CFD solver**. Nevertheless, compatibility depends on the installed software version, compiled models, dependencies, and local computing environment. Please check the case configuration and software setup before running the simulations.
+
+## Getting started
+
+1. Download and extract [`CFD-DEM-Cases.zip`](./CFD-DEM-Cases.zip).
+2. Select a case under `SingleParticleCases/` or `FixbedCase/`.
+3. Review the CFD and DEM input files, boundary conditions, run scripts, and local file paths.
+4. Set up a compatible CFDEMcoupling-PFM environment and run the selected case.
+
+## Reference
+
+If you use these cases in your research, please cite the associated publication:
+
+*Multiscale Modeling for Hydrogen-Based Direct Reduction of Iron Ore with CFD–DEM: From Single Pellet to Packed Bed.*
+
+## Questions, feedback, and collaboration
+
+If you have questions about the case setup or encounter compatibility issues, please contact the authors.
+
+We welcome feedback and improvements based on the shared cases and would be pleased to discuss further model development and potential research collaborations.
